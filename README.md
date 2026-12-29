@@ -124,7 +124,7 @@ against MongoDB and verifies data persistence after Pod replacement.
 GitHub Actions builds the image, runs the unit tests, and provisions a
 temporary kind cluster for the smoke test.
 
-The core implementation was tested on Docker Desktop / Kubernetes 1.36.1: all 17 API unit tests and the real MongoDB CRUD and persistence smoke test passed. This snapshot retains that implementation with the verified image digests. GitHub-hosted CI has not yet been observed.
+The core implementation was tested on Docker Desktop / Kubernetes 1.36.1: all 17 API unit tests and the real MongoDB CRUD and persistence smoke test passed. This snapshot retains that implementation with the verified image digests. The [GitHub Actions workflow](https://github.com/borhanibarbod/bookstore-kubernetes/actions/runs/52629003528) also completed successfully.
 
 ## Scope
 
